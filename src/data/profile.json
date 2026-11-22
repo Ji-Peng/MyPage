@@ -90,6 +90,12 @@
       "label": "0000-0002-0679-7212"
     },
     {
+      "name": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/jipeng-zhang-a53664304/",
+      "label": "LinkedIn"
+    },
+    {
       "name": "Email",
       "icon": "envelope",
       "url": "mailto:jp-zhang@outlook.com",
