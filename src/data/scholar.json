@@ -1,14 +1,14 @@
 {
   "userId": "dL1IM-M9ltIC",
   "profileUrl": "https://scholar.google.com/citations?user=dL1IM-M9ltIC&hl=en",
-  "updatedAt": "2026-11-21T03:09:57.191461+00:00",
-  "totalCitations": 296,
+  "updatedAt": "2026-11-23T02:00:03.899471+00:00",
+  "totalCitations": 297,
   "hIndex": 8,
   "i10Index": 7,
   "stats": {
     "citations": {
-      "all": 296,
-      "recent": 296
+      "all": 297,
+      "recent": 297
     },
     "hIndex": {
       "all": 8,
@@ -42,7 +42,7 @@
     },
     {
       "year": 2026,
-      "citations": 125
+      "citations": 126
     }
   ],
   "publications": [
@@ -63,7 +63,7 @@
     },
     {
       "title": "Optimized Software Implementation of Keccak, Kyber, and Dilithium on RV{32,64}IM{B}{V}",
-      "citations": 34,
+      "citations": 35,
       "year": 2024
     },
     {
