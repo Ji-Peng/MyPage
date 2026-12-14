@@ -1,14 +1,14 @@
 {
   "userId": "dL1IM-M9ltIC",
   "profileUrl": "https://scholar.google.com/citations?user=dL1IM-M9ltIC&hl=en",
-  "updatedAt": "2026-12-07T02:00:03.726263+00:00",
-  "totalCitations": 313,
+  "updatedAt": "2026-12-14T02:00:04.462198+00:00",
+  "totalCitations": 314,
   "hIndex": 8,
   "i10Index": 7,
   "stats": {
     "citations": {
-      "all": 313,
-      "recent": 313
+      "all": 314,
+      "recent": 314
     },
     "hIndex": {
       "all": 8,
@@ -42,7 +42,7 @@
     },
     {
       "year": 2026,
-      "citations": 142
+      "citations": 143
     }
   ],
   "publications": [
@@ -58,7 +58,7 @@
     },
     {
       "title": "Optimized Software Implementation of Keccak, Kyber, and Dilithium on RV{32,64}IM{B}{V}",
-      "citations": 40,
+      "citations": 41,
       "year": 2024
     },
     {
@@ -112,12 +112,12 @@
       "year": 2020
     },
     {
-      "title": "Efficient and Compact High-order Masking Raccoon on Memory Constrained Devices",
+      "title": "MamaBearZKP: A Holistic Co-design of Prime Fields and Proving Stacks for High-Throughput ZKP on Modern CPUs",
       "citations": 1,
       "year": 2026
     },
     {
-      "title": "MamaBearZKP: A Holistic Co-design of Prime Fields and Proving Stacks for High-Throughput ZKP on Modern CPUs",
+      "title": "Efficient and Compact High-order Masking Raccoon on Memory Constrained Devices",
       "citations": 1,
       "year": 2026
     },
